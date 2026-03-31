@@ -1,0 +1,46 @@
+# Newsletter System Dependencies
+
+# Database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+alembic==1.12.1
+
+# Quantum Cryptography
+liboqs-python==0.8.0
+
+# Email Processing
+python-email-validator==2.1.0
+email-reply-parser==0.5.5
+markdownify==0.11.6
+
+# Web Framework (for API endpoints)
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+
+# Async Processing
+celery==5.3.4
+redis==5.0.1
+
+# Monitoring & Logging
+python-json-logger==2.0.7
+prometheus-client==0.19.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+pytest-postgresql==5.0.0
+
+# Code Quality
+black==23.12.0
+flake8==6.1.0
+isort==5.13.2
+mypy==1.7.1
+
+# Utilities
+python-dotenv==1.0.0
+click==8.1.7
+pyyaml==6.0.1
+tenacity==8.2.3
